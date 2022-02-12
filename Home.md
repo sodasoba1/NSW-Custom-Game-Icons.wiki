@@ -10,7 +10,8 @@
 
 ***
 
-**Prerequisite** items recommended for this tutorial:
+### Prerequisite ### 
+items recommended for this tutorial:
 
  * Nintendo Switch :video_game:
    * :one: [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) -CFW 
@@ -36,7 +37,8 @@ Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & [NXThemesIn
 
 ![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
 
-**atmosphere 0.19.0 a lot changed follow these steps**
+### atmosphere 0.19.0+ ### 
+a lot changed follow these steps**
 Grab [switch-sys-tweak](https://github.com/p-sam/switch-sys-tweak/actions) - the latest build is usually in `AMS X.XX.X git pull`
 You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp` and set up a *[toolbox.json](/setup-00FF747765616BFF.zip)* with the following contents:
 
@@ -79,7 +81,7 @@ the folder ```00FF747765616BFF``` should transfer over & look like similar to th
 >`SD:/atmosphere/contents/00FF747765616BFF`
 
 
-***
+### Supported Themes for Vertical & Horizontal ### 
 
 Grab a horizontal or vertical theme from [Hotshotz79 Custom Game Icons repo](https://github.com/hotshotz79/NX-Custom-Game-Icons) 
  > :arrow_right_hook: or you can use mine [my vertical themes](https://github.com/sodasoba1/nx-vertical-themes)
@@ -123,11 +125,12 @@ congratulations you have now installed the theme(s) now we can start selecting c
 if you haven't already downloaded [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) do that now and we will begin the next step.
 
 ***
+### NX-GIC ### 
 
 When you first launch the program you will need to ```scan``` so you can pull the icon repos, there is also an offline method but I won't be going into that here.
 
 ![nxgic](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/nx-gic.png>)
->:left_speech_bubble: this part will take a while as it's grabbing 2800+ icons
+>:left_speech_bubble: this part will take a while as it's grabbing 4500+ icons
 
 Now lets setup the switch ip for ftp transfers 
 >`File > Settings`
@@ -148,6 +151,8 @@ open FTPD on your switch from the hbmenu and input the switch ip shown in ftpd i
 
 
 with ftpd running in nx-gic goto 
+
+## NX Title List Dumper ##
 
 >`Title IDs > Install NX Title List Dumper (NRO)`
 >
@@ -249,7 +254,7 @@ You can also edit your output before transferring files to the switch
 >
 >You can set a custom title / Author & Version if you wish.8
  
-***
+## Transferring ###
 
 when you are happy with your chosen icon(s) click `transfer`
 
@@ -267,6 +272,8 @@ in `SD:/atmosphere/contents/[titleid]/icon.jpg`
 once you've finished transferring you can close ftpd 
 
 >You may need to reboot for icons to refresh
+
+###  EXAMPLE ### 
 
 Here are the results of what we have just done
 
