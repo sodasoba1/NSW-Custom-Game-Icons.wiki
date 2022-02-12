@@ -10,7 +10,7 @@
 
 ***
 
-### Prerequisite ### 
+## Prerequisites ##
 items recommended for this tutorial:
 
  * Nintendo Switch :video_game:
@@ -37,7 +37,7 @@ Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & [NXThemesIn
 
 ![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
 
-### atmosphere 0.19.0+ ### 
+## atmosphere 0.19.0+ ##
 a lot changed follow these steps**
 Grab [switch-sys-tweak](https://github.com/p-sam/switch-sys-tweak/actions) - the latest build is usually in `AMS X.XX.X git pull`
 You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp` and set up a *[toolbox.json](/setup-00FF747765616BFF.zip)* with the following contents:
@@ -125,7 +125,7 @@ congratulations you have now installed the theme(s) now we can start selecting c
 if you haven't already downloaded [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) do that now and we will begin the next step.
 
 ***
-### NX-GIC ### 
+## NX-GIC ##
 
 When you first launch the program you will need to ```scan``` so you can pull the icon repos, there is also an offline method but I won't be going into that here.
 
@@ -254,7 +254,7 @@ You can also edit your output before transferring files to the switch
 >
 >You can set a custom title / Author & Version if you wish.8
  
-## Transferring ###
+## Transferring ##
 
 when you are happy with your chosen icon(s) click `transfer`
 
@@ -289,7 +289,8 @@ and check out all your new icons in `all software`
 
 >Title renaming will not sort games in the order by title this is a cosmetic change only.
 
->## :incoming_envelope: feel free to request icons from me via GBATemp :incoming_envelope:##
+## Requests ##
+> :incoming_envelope: feel free to request icons from me via GBATemp :incoming_envelope:
 > :link:[SodaSoba @ GBATemp](https://gbatemp.net/members/sodasoba.449962/)
 
 ---
