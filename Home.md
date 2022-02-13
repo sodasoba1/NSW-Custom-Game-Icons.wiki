@@ -11,7 +11,7 @@ Written for nx-gic v1.3.0
 
 ***
 
-## Prerequisites ##
+# Prerequisites #
 items recommended for this tutorial:
 
  * Nintendo Switch :video_game:
@@ -28,16 +28,10 @@ items recommended for this tutorial:
 	   > :left_speech_bubble:winSCP is bundled with NXGIC
 
 	   >![titledump](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/nx-gic-rel.png>)
-   
-***
-
-I recommend using the ftp method over mtp as i personally find ftp to be faster, especially when you are bulk transferring custom icons, so that's the method I will be outlining in this tutorial.
-
-Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & if you plan on using a custom switch theme grab [NXThemesInstaller.nro](https://github.com/exelix11/SwitchThemeInjector/releases/download/v-4.6/NXThemesInstaller.nro) and place the nro(s) into `SD:/switch/` both of these are available on the _homebrew appstore!_
-
-![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
+---
 
 ## atmosphere 0.19.0+ ##
+
 Grab [switch-sys-tweak](https://github.com/p-sam/switch-sys-tweak/actions) - the latest build is usually in `AMS X.XX.X git pull`
 
 this build can expire and if it's unavailable you can either build the nsp or request one on gbatemp or sometimes check
@@ -68,7 +62,8 @@ Alternatively have the toolbox.json & boot.flag pre setup *[here](https://github
 you will still need to download and to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp`
 
 ***
-### Supported Themes for Vertical & Horizontal ### 
+
+## Supported Themes for Vertical & Horizontal icons ##
 
 Grab a horizontal or vertical theme from [Hotshotz79 Custom Game Icons repo](https://github.com/hotshotz79/NX-Custom-Game-Icons) 
  > :arrow_right_hook: or you can use mine [my vertical themes](https://github.com/sodasoba1/nx-vertical-themes)
@@ -80,7 +75,9 @@ __vertical__ or __horizontal__
 * home - homescreen
 
 >:left_speech_bubble: I recommend grabbing all 3 types for either theme
-***
+
+  Installing a Theme
+  ---
 
 make a folder on the `root` of your SD card called ```themes``` if it doesn't already exist
 
@@ -109,10 +106,12 @@ once you've installed the theme(s) you will need to reboot.
 ![NXThemes](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/nxtheme3.jpg>)
 
 congratulations you have now installed the theme(s) now we can start selecting custom icons
-if you haven't already downloaded [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) do that now and we will begin the next step.
 
 ***
-## NX-GIC ##
+
+# Using  NX-GIC #
+
+if you haven't already downloaded [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) do that now and we will begin the next step.
 
 When you first launch the program you will need to ```scan``` so you can pull the icon repos, there is also an offline method but I won't be going into that here.
 
@@ -139,7 +138,7 @@ open FTPD on your switch from the hbmenu and input the switch ip shown in ftpd i
 
 with ftpd running in nx-gic goto 
 
-## NX Title List Dumper ##
+ ## NX Title List Dumper ##
 
 >`Title IDs > Install NX Title List Dumper (NRO)`
 >
@@ -195,7 +194,10 @@ and hit `ok` in NX-GIC
 
 ![cvs-complete](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/done2.jpg>)
 
-***
+
+Using Auto GIC
+---
+
 ![nxgic](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/auto-nx-gic.jpg>)
 
 Click on `Auto GIC` then from the drop down select the `style` to match your installed theme
@@ -207,9 +209,9 @@ click on `Add All to Output` to add the matching icons to the upload queue
 
 >you may notice some icons aren't found or matched this can be due to 1 of 2 reasons
 >	
->*	1. The Icon Doesn't exist.
+> 	1. The Icon Doesn't exist.
 >	2. The title ID you have is different from the title ID on the repo.
->  *	:arrow_right_hook: homebrew forwarders are usually not matched so you will have to manually change the TID in the output section
+>  	:arrow_right_hook: homebrew forwarders are usually not matched so you will have to manually change the TID in the output section
   
  you can also add icons individually auto-gic I believe picks the first icon found.
  
@@ -240,8 +242,10 @@ You can also edit your output before transferring files to the switch
 >you can click on the `view` button and the icon will open and show you the image in the queue
 >
 >You can set a custom title / Author & Version if you wish.8
+
  
-## Transferring ##
+Transferring
+---
 
 when you are happy with your chosen icon(s) click `transfer`
 
@@ -260,11 +264,27 @@ once you've finished transferring you can close ftpd
 
 >You may need to reboot for icons to refresh
 
-###  EXAMPLE ### 
+Recommended transfer method
+---
+
+I recommend using the ftp method over mtp as i personally find ftp to be faster, especially when you are bulk transferring custom icons, so that's the method I will be outlining in this tutorial.
+
+Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & if you plan on using a custom switch theme grab [NXThemesInstaller.nro](https://github.com/exelix11/SwitchThemeInjector/releases/download/v-4.6/NXThemesInstaller.nro) and place the nro(s) into `SD:/switch/` both of these are available on the _homebrew appstore!_
+
+![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
+
+***
+###  EXAMPLES & TIPS ### 
 
 Here are the results of what we have just done
-
-As you can see Yo-Kai Watch is renamed
+You also can change the title name, author and version, just place a config.ini file in the same folder as your icon.jpg, the file structure is:
+```
+[override_nacp]
+name=my custom title name game
+author=someone
+display_version=X.X.X
+```
+As you can see Yo-Kai Watch is renamed using config.ini
 
 ![yokai](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/yokai.jpg>)
 
@@ -276,24 +296,35 @@ and check out all your new icons in `all software`
 
 >Title renaming will not sort games in the order by title this is a cosmetic change only.
 
-## Requests ##
-> :incoming_envelope: feel free to request icons from me via GBATemp :incoming_envelope:
-> :link:[SodaSoba @ GBATemp](https://gbatemp.net/members/sodasoba.449962/)
-
----
 you can also extract layout.json and use it with other themes using switch theme injector on the pc or exelix online injector
 ![finished](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/horizontal-home.jpg>)
 
 ![finished](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/vertical-home.jpg>)
+
 ---
 
-   *[DEFAULT ICONS](https://github.com/sodasoba1/NX-Custom-Game-Icons-Horizontal/tree/main/Default)
+## Requests ##
+> :incoming_envelope: feel free to request icons from me via GBATemp :incoming_envelope:
+> :link:[SodaSoba @ GBATemp](https://gbatemp.net/members/sodasoba.449962/)
+
+Icons
+---
+
+   [DEFAULT ICONS](https://github.com/sodasoba1/NX-Custom-Game-Icons-Horizontal/tree/main/Default)
    
-   *[HORIZONTAL ICONS](https://github.com/sodasoba1/NX-Custom-Game-Icons-Horizontal/tree/main/Horizontal)
+   [HORIZONTAL ICONS](https://github.com/sodasoba1/NX-Custom-Game-Icons-Horizontal/tree/main/Horizontal)
    
-   *[VERTICAL ICONS](https://github.com/sodasoba1/NSW-Custom-Game-Icons/tree/main/Vertical)
+   [VERTICAL ICONS](https://github.com/sodasoba1/NSW-Custom-Game-Icons/tree/main/Vertical)
+
+Searching for Icons
+---
+
+   [File Finder](https://github.com/sodasoba1/NSW-Custom-Game-Icons/find/main)
+
+----------------
 
 ### Older Version ###
+
 **atmosphere 0.18.0**
 a pre compiled version can be found on GBATEMP to get custom icons working you will need [switch-sys-tweak](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub-no-forwarders.574675/page-10#post-9366960) `NSAM` seems to work better if that crashes try the other version
 
