@@ -293,22 +293,18 @@ you can also extract layout.json and use it with other themes using switch theme
    
    *[VERTICAL ICONS](https://github.com/sodasoba1/NSW-Custom-Game-Icons/tree/main/Vertical)
 
+### Older Version ###
+**atmosphere 0.18.0**
+a pre compiled version can be found on GBATEMP to get custom icons working you will need [switch-sys-tweak](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub-no-forwarders.574675/page-10#post-9366960) `NSAM` seems to work better if that crashes try the other version
+
+once you have the precompiled sys-tweak place the contents of the archive into 
+```SD:/atmosphere/contents/```
+the folder ```00FF747765616BFF``` should transfer over & look like similar to this:
+
+![SD-contents](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/sdcontents1.png>)
+>
+>`SD:/atmosphere/contents/00FF747765616BFF`
+
 
 Credits & Thanks
 ----------------
-
-:link: [cucholix](https://gbatemp.net/members/cucholix.411991/) @ GBATemp for sharing the process to making these work
-
-:link: [p-sam](https://github.com/p-sam) for the *AWESOME* work on switch-sys-tweak
-
-:link: [hotshotz79](https://github.com/hotshotz79) for nx-gic both vert & horizontal themes and reaching out and considering me as a tester for his app
-
-:link: [exelix](https://github.com/exelix11) for the switch themes injector
-
-:link: [mtheall](https://github.com/mtheall) for ftpd
-
-:link: [HamletDuFromage](https://github.com/HamletDuFromage) for [nx-titles-list-dumper](https://github.com/HamletDuFromage/nx-titles-list-dumper/releases) which was a fullfilled request I made on GBATemp
-
-all the atmosphere team for an awesome CFW :link: [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere)
-
-If I've missed you I'm sorry & feel free to get in touch. :incoming_envelope:
