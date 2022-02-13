@@ -274,7 +274,8 @@ Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & if you plan
 ![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
 
 ***
-###  EXAMPLES & TIPS ### 
+
+#  EXAMPLES & TIPS #
 
 Here are the results of what we have just done
 You also can change the title name, author and version, just place a config.ini file in the same folder as your icon.jpg, the file structure is:
