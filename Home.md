@@ -1,12 +1,13 @@
+### How to use this Repo ###
 ![Header](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/header.jpg>)
 
-### Written for nx-gic v1.3.0 ###
+Written for nx-gic v1.3.0
 
-:memo: to use this repo correctly you will need to preapare your switch first :memo:
+:memo: to use this repo correctly you will need to preapare your switch first
 
 :heavy_check_mark: this entire guide and process only works on atmosphere
 
-:x: sxos will not work :x:
+:x: sxos will not work
 
 ***
 
@@ -14,35 +15,45 @@
 items recommended for this tutorial:
 
  * Nintendo Switch :video_game:
-   * :one: [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) -CFW 
-   * :two: [switch-sys-tweak](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub-no-forwarders.574675/) -cfw sysmodule/homebrew 
-   * :three: [ftpd](https://github.com/mtheall/ftpd/releases/) -nro/homebrew 
-   * :four: [NXThemesInstaller](https://github.com/exelix11/SwitchThemeInjector/releases/) -nro/homebrew 
-   * :five: [Vertical/Horizontal Theme](https://github.com/hotshotz79/NX-Custom-Game-Icons) -NXTheme/homebrew theme file(s)
+   * [Atmosphere](https://github.com/Atmosphere-NX/Atmosphere) -CFW 
+   * [switch-sys-tweak](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub-no-forwarders.574675/) -cfw sysmodule/homebrew 
+   * [ftpd](https://github.com/mtheall/ftpd/releases/) -nro/homebrew 
+   * [NXThemesInstaller](https://github.com/exelix11/SwitchThemeInjector/releases/) -nro/homebrew 
+   * [Vertical/Horizontal Theme](https://github.com/hotshotz79/NX-Custom-Game-Icons) -NXTheme/homebrew theme file(s)
 		* :arrow_right_hook: [my vertical themes](https://github.com/sodasoba1/nx-vertical-themes) -optional
-   * :six: [nx-titles-list-dumper](https://github.com/HamletDuFromage/nx-titles-list-dumper/releases) -nro/homebrew (*Pulled with nc-gix 1.3.0*)
+   * [nx-titles-list-dumper](https://github.com/HamletDuFromage/nx-titles-list-dumper/releases) -nro/homebrew (*Pulled with nc-gix 1.3.0*)
  * PC :computer:
-   * :one: [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) -Icon Repo & Transfer tool
+   * [NX-GIC](https://github.com/hotshotz79/NX-Game-Icon-Customizer) -Icon Repo & Transfer tool
      * :arrow_right_hook: FTP
-	 >![titledump](<.screenshots/nx-gic-rel.png>)
-	 >
-	 >:left_speech_bubble:winSCP is bundled with NXGIC
+	   > :left_speech_bubble:winSCP is bundled with NXGIC
 
+	   >![titledump](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/nx-gic-rel.png>)
    
 ***
 
 I recommend using the ftp method over mtp as i personally find ftp to be faster, especially when you are bulk transferring custom icons, so that's the method I will be outlining in this tutorial.
 
-Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & [NXThemesInstaller.nro](https://github.com/exelix11/SwitchThemeInjector/releases/download/v-4.6/NXThemesInstaller.nro) and place the nro(s) into `SD:/switch/` both of these are available on the _homebrew appstore!_
+Firstly grab [ftpd.nro](https://github.com/mtheall/ftpd/releases/) & if you plan on using a custom switch theme grab [NXThemesInstaller.nro](https://github.com/exelix11/SwitchThemeInjector/releases/download/v-4.6/NXThemesInstaller.nro) and place the nro(s) into `SD:/switch/` both of these are available on the _homebrew appstore!_
 
 ![AppStore](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/appstore.jpg>)
 
 ## atmosphere 0.19.0+ ##
-a lot changed follow these steps**
 Grab [switch-sys-tweak](https://github.com/p-sam/switch-sys-tweak/actions) - the latest build is usually in `AMS X.XX.X git pull`
-You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp` and set up a *[toolbox.json](/setup-00FF747765616BFF.zip)* with the following contents:
 
-`SD:/atmosphere/contents/00FF747765616BFF/toolbox.json`
+this build can expire and if it's unavailable you can either build the nsp or request one on gbatemp or sometimes check
+[16BitWonder-Git Repo](https://github.com/16BitWonder/switch-sys-tweak).
+
+You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp`
+
+Once you've done that setup this folder structure and contents on your SD card:
+```
+SDMC:/atmosphere/contents/00FF747765616BFF/flags/
+                          │                └ boot2.flag
+                          │ exefs.nsp
+                          └ toolbox.json
+```
+
+`SDMC:/atmosphere/contents/00FF747765616BFF/toolbox.json`
 
 ```
 {
@@ -51,36 +62,12 @@ You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-twea
   "requires_reboot": true
 }
 ```
->`SD:/atmosphere/contents/00FF747765616BFF/flags/boot2.flag` -empty file
+>`SDMC:/atmosphere/contents/00FF747765616BFF/flags/boot2.flag` -empty file
 
-Once you've done that create this folder and contents on your SD card:
-```
-atmosphere/
-    ˪ contents/
-       ˪ 00FF747765616BFF/
-              ˪ flags/
-                  ˪ boot2.flag
-       ˪ exefs.nsp
-       ˪ toolbox.json
-```
-
-I have the toolbox.json & boot.flag pre setup *[here](/setup-00FF747765616BFF.zip)* just copy the contents to the `root` of your sd card `SD:/`
+Alternatively have the toolbox.json & boot.flag pre setup *[here](https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/setup-00FF747765616BFF.zip)* just copy the contents to the `root` of your sd card `SDMC:/`
 you will still need to download and to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp`
 
 ***
-
-**atmosphere 0.18.0**
-a pre compiled version can be found on GBATEMP to get custom icons working you will need [switch-sys-tweak](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub-no-forwarders.574675/page-10#post-9366960) `NSAM` seems to work better if that crashes try the other version
-
-once you have the precompiled sys-tweak place the contents of the archive into 
-```SD:/atmosphere/contents/```
-the folder ```00FF747765616BFF``` should transfer over & look like similar to this:
-
-![SD-contents](<https://github.com/sodasoba1/NSW-Custom-Game-Icons/raw/main/.screenshots/sdcontents1.png>)
->
->`SD:/atmosphere/contents/00FF747765616BFF`
-
-
 ### Supported Themes for Vertical & Horizontal ### 
 
 Grab a horizontal or vertical theme from [Hotshotz79 Custom Game Icons repo](https://github.com/hotshotz79/NX-Custom-Game-Icons) 
