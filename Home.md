@@ -36,6 +36,7 @@ Grab [switch-sys-tweak](https://github.com/p-sam/switch-sys-tweak/actions) - the
 
 this build can expire and if it's unavailable you can either build the nsp or request one on gbatemp or sometimes check
 [16BitWonder-Git Repo](https://github.com/16BitWonder/switch-sys-tweak).
+[latest version on GBATemp](https://gbatemp.net/threads/custom-game-icons-tutorial-and-sharing-hub.574675/post-9738297)
 
 You need to rename the *[sys-tweak.nsp](https://github.com/p-sam/switch-sys-tweak/actions)* to `exefs.nsp`
 
